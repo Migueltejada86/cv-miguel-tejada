@@ -17,7 +17,7 @@ Elegí la versión según el perfil o servicio que necesitás:
 3. **[CV Creativo, Visual, Fotografía, Audio & Redes / CM (PDF)](pdf/CV_Miguel_Tejada_Creativo_Visual_GenAI.pdf)**  
    Diseño UI/branding, video/motion, GenAI + post-producción, fotografía, Community Management, visuales live (`Resolume`/`TouchDesigner`) y música.
 4. **[CV Emergencias Prehospitalarias, Seguridad Contra Incendios & HyS (PDF)](pdf/CV_Miguel_Tejada_Emergencias_HyS.pdf)**  
-   +15 años: 4 años UTIM Córdoba Capital + 4 años Rescate Vehicular RAC + 2 años otras empresas de emergencias médicas + 3 años Jefe de Turno Bomberos Industriales VW CIC (+200 capacitados) + Bombero Voluntario Cabo 1° Alta Gracia (2001–2015, +500 intervenciones), auditorías IRAM/NFPA y clases prácticas.
+   +15 años: 4 años UTIM Córdoba Capital + 4 años Rescate Vehicular RAC + 2 años otras empresas de emergencias médicas + 3 años Jefe de Turno Bomberos Industriales VW CIC (+200 capacitados, preparación IRAM/NFPA y auditorías HyS/SSO exitosas a cargo) + Bombero Voluntario Cabo 1° Alta Gracia (2001–2015, +500 intervenciones), consultoría externa y clases prácticas.
 
 ---
 
